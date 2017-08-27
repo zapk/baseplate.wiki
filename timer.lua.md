@@ -5,7 +5,7 @@ Timer library that hooks into Torque schedules.
 ```
 #### Example:
 ```Lua
-local test = timer.Simple( 1, function()
+timer.Simple( 1, function()
   print('Hello!')
 end )
 -- Will print 'Hello!' in 1 second.
