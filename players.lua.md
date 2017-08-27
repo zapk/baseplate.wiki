@@ -6,8 +6,8 @@ Library for handling Blockland players with Lua.
 
 --[[bool]]   Player:HasClient()
 --[[client]] Player:GetClient()
---[[vector]] Player:GetPosition()
---[[void]]   Player:SetPosition( vector pos )
+--[[vector]] Player:GetPos()
+--[[void]]   Player:SetPos( vector pos )
 --[[vector]] Player:GetVelocity()
 --[[void]]   Player:SetVelocity( vector vel )
 --[[void]]   Player:Kill()
